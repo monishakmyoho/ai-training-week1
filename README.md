@@ -1,1 +1,1 @@
-# AI Training week 1
+# AI Training week 1 - Main Branch
