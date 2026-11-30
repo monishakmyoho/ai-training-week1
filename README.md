@@ -1,1 +1,1 @@
-# AI Training week 1 - Conflict Branch
+# AI Training week 1 - Conflict Branch 
